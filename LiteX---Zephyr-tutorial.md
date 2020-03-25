@@ -302,8 +302,8 @@ cp boot.bin /tftpboot/boot.bin
 
 [LiteX Buildenv](https://github.com/timvideos/litex-buildenv) is a project which creates an advanced building environment for the LiteX ecosystem.
 
-More informations how to run Zephyr using LiteX Buildenv can be found in [the project's Wiki](https://github.com/timvideos/litex-buildenv/wiki/Zephyr)
+More information about how to run Zephyr using LiteX Buildenv can be found in [the project's Wiki](https://github.com/timvideos/litex-buildenv/wiki/Zephyr)
 
 ### Other
 
-[This repository](https://github.com/rw1nkler/litex-zephyr-build) contains a minimalistic setup for LiteX-Zephyr development.
+[This repository](https://github.com/rw1nkler/litex-zephyr-build) contains a minimal setup for LiteX-Zephyr development.
