@@ -105,17 +105,26 @@ pip3 install git+https://github.com/enjoy-digital/liteeth.git
 
 ### xc3sprog
 
-1. Download the `xc3sprog` program from [this repository](#https://github.com/antmicro/xc3sprog):
+1. Install prerequisites:
+
+```
+sudo apt install -y libusb-dev libftdi-dev
+```
+
+And libftd2xx (version 1.4.8) from the [website](https://www.ftdichip.com/Drivers/D2XX.htm):
+
+2. Download the `xc3sprog` program from [this repository](https://github.com/antmicro/xc3sprog):
 
 ```
 git clone --recursive https://github.com/antmicro/xc3sprog
 ```
 
-2. Build and install the program
+3. Build and install the program
 
 ```
 cd xc3sprog
 mkdir build
+cd build
 cmake ..
 make -j$(nproc)
 sudo make install
@@ -169,10 +178,10 @@ tree -L -d2
 ```
 .
 ├── gateware
-│   ├── <...>
-│   ├── top.bit (file with the final bitstream)
-│   ├── top.v (file with the final verilog)
-│   ├── <...>
+│   ├── <...>
+│   ├── top.bit (file with the final bitstream)
+│   ├── top.v (file with the final verilog)
+│   ├── <...>
 └── software
     ├── bios
     ├── include
@@ -302,8 +311,8 @@ cp boot.bin /tftpboot/boot.bin
 
 [LiteX Buildenv](https://github.com/timvideos/litex-buildenv) is a project which creates an advanced building environment for the LiteX ecosystem.
 
-More information about how to run Zephyr using LiteX Buildenv can be found in [the project's Wiki](https://github.com/timvideos/litex-buildenv/wiki/Zephyr)
+More informations how to run Zephyr using LiteX Buildenv can be found in [the project's Wiki](https://github.com/timvideos/litex-buildenv/wiki/Zephyr)
 
 ### Other
 
-[This repository](https://github.com/rw1nkler/litex-zephyr-build) contains a minimal setup for LiteX-Zephyr development.
+[This repository](https://github.com/rw1nkler/litex-zephyr-build) contains a minimalistic setup for LiteX-Zephyr development.
