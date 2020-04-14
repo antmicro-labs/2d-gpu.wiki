@@ -101,6 +101,8 @@ Install required LiteX cores libraries:
 ```
 pip3 install git+https://github.com/enjoy-digital/litedram.git 
 pip3 install git+https://github.com/enjoy-digital/liteeth.git
+pip3 install git+https://github.com/enjoy-digital/liteiclink
+pip3 install git+https://github.com/enjoy-digital/litex
 ```
 
 ### xc3sprog
